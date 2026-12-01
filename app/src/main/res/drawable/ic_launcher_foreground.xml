@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Halaman kiri -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M53,40C47,36 38,34 30,36L30,72C38,70 47,72 53,76Z" />
+    <!-- Halaman kanan -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M55,40C61,36 70,34 78,36L78,72C70,70 61,72 55,76Z" />
+
+    <!-- Garis teks halaman kiri -->
+    <path
+        android:fillColor="#B2DFDB"
+        android:pathData="M35,45h14v2h-14zM35,51h14v2h-14zM35,57h11v2h-11z" />
+    <!-- Garis teks halaman kanan -->
+    <path
+        android:fillColor="#B2DFDB"
+        android:pathData="M59,45h14v2h-14zM59,51h14v2h-14zM59,57h11v2h-11z" />
+
+    <!-- Pita penanda -->
+    <path
+        android:fillColor="#F9A825"
+        android:pathData="M64,33h8v17l-4,-4l-4,4z" />
+</vector>

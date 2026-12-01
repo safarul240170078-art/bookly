@@ -1,0 +1,177 @@
+<resources>
+    <string name="app_name">Bookly</string>
+    <string name="splash_tagline">Katalog dan Jual Beli Buku Bekas</string>
+
+    <string name="login_title">Masuk ke Bookly</string>
+    <string name="register_title">Buat Akun Baru</string>
+    <string name="hint_nama">Nama lengkap</string>
+    <string name="hint_wa">Nomor WhatsApp (contoh: 62812xxxxxxx)</string>
+    <string name="hint_email">Email</string>
+    <string name="hint_password">Kata sandi</string>
+    <string name="hint_konfirmasi">Konfirmasi kata sandi</string>
+    <string name="btn_login">Masuk</string>
+    <string name="btn_register">Daftar</string>
+    <string name="btn_logout">Keluar</string>
+    <string name="link_ke_register">Belum punya akun? Daftar</string>
+    <string name="link_ke_login">Sudah punya akun? Masuk</string>
+    <string name="welcome_format">Halo, %1$s</string>
+    <string name="home_placeholder">Beranda Bookly (sementara)</string>
+
+    <string name="error_nama_kosong">Nama tidak boleh kosong</string>
+    <string name="error_wa_tidak_valid">Nomor WhatsApp tidak valid</string>
+    <string name="error_email_kosong">Email tidak boleh kosong</string>
+    <string name="error_email_tidak_valid">Format email tidak valid</string>
+    <string name="error_password_kosong">Kata sandi tidak boleh kosong</string>
+    <string name="error_password_pendek">Kata sandi minimal 6 karakter</string>
+    <string name="error_konfirmasi_beda">Konfirmasi kata sandi tidak sama</string>
+
+    <string name="error_login_salah">Email atau kata sandi salah</string>
+    <string name="error_user_tidak_ada">Akun tidak ditemukan atau dinonaktifkan</string>
+    <string name="error_email_terpakai">Email sudah terdaftar</string>
+    <string name="error_password_lemah">Kata sandi terlalu lemah</string>
+    <string name="error_jaringan">Tidak ada koneksi internet</string>
+    <string name="error_umum">Terjadi kesalahan, coba lagi</string>
+    <string name="error_simpan_profil">Akun dibuat, tetapi profil gagal disimpan</string>
+
+    <string name="nav_beranda">Beranda</string>
+    <string name="nav_buku_saya">Buku Saya</string>
+    <string name="nav_profil">Profil</string>
+    <string name="title_katalog">Katalog Buku</string>
+    <string name="title_buku_saya">Buku Saya</string>
+    <string name="title_profil">Profil Saya</string>
+    <string name="empty_katalog">Belum ada buku yang dijual</string>
+    <string name="empty_buku_saya">Kamu belum memasang buku</string>
+    <string name="book_author_format">oleh %1$s</string>
+    <string name="book_meta_format">%1$s • %2$s</string>
+    <string name="error_muat_buku">Gagal memuat buku: %1$s</string>
+    <string name="label_nama">Nama</string>
+    <string name="label_email">Email</string>
+    <string name="label_wa">WhatsApp</string>
+    <string name="dialog_logout_title">Keluar dari akun?</string>
+    <string name="dialog_logout_message">Kamu perlu masuk lagi untuk memakai Bookly.</string>
+    <string name="btn_batal">Batal</string>
+
+    <string name="title_tambah_buku">Tambah Buku</string>
+    <string name="title_edit_buku">Edit Buku</string>
+    <string name="title_detail_buku">Detail Buku</string>
+    <string name="cd_tambah_buku">Tambah buku</string>
+
+    <string name="hint_judul">Judul buku</string>
+    <string name="hint_penulis">Penulis</string>
+    <string name="hint_kategori">Kategori</string>
+    <string name="hint_harga">Harga (Rp)</string>
+    <string name="hint_kondisi">Kondisi</string>
+    <string name="hint_deskripsi">Deskripsi (opsional)</string>
+
+    <string name="btn_simpan">Simpan</string>
+    <string name="btn_edit">Edit</string>
+    <string name="btn_hapus">Hapus</string>
+    <string name="btn_hubungi">Hubungi Penjual via WhatsApp</string>
+    <string name="btn_tandai_terjual">Tandai Terjual</string>
+    <string name="btn_tandai_tersedia">Tandai Tersedia</string>
+
+    <string name="label_deskripsi">Deskripsi</string>
+    <string name="deskripsi_kosong">Tidak ada deskripsi</string>
+    <string name="detail_kategori_format">Kategori: %1$s</string>
+    <string name="detail_kondisi_format">Kondisi: %1$s</string>
+    <string name="detail_penjual_format">Penjual: %1$s</string>
+    <string name="wa_message_format">Halo, saya tertarik dengan buku \"%1$s\" di Bookly. Apakah masih tersedia?</string>
+
+    <string name="error_judul_kosong">Judul tidak boleh kosong</string>
+    <string name="error_penulis_kosong">Penulis tidak boleh kosong</string>
+    <string name="error_kategori_kosong">Pilih kategori</string>
+    <string name="error_harga_tidak_valid">Harga harus berupa angka lebih dari 0</string>
+    <string name="error_kondisi_kosong">Pilih kondisi</string>
+    <string name="error_profil_tidak_ada">Profil penjual tidak ditemukan</string>
+    <string name="error_buku_tidak_ditemukan">Buku tidak ditemukan</string>
+    <string name="error_simpan_buku">Gagal menyimpan buku: %1$s</string>
+    <string name="error_hapus_buku">Gagal menghapus buku: %1$s</string>
+    <string name="error_ubah_status">Gagal mengubah status: %1$s</string>
+    <string name="error_wa_tidak_terpasang">Tidak bisa membuka WhatsApp</string>
+
+    <string name="msg_buku_disimpan">Buku berhasil disimpan</string>
+    <string name="msg_buku_diperbarui">Perubahan disimpan</string>
+    <string name="msg_buku_dihapus">Buku dihapus</string>
+    <string name="dialog_hapus_title">Hapus buku ini?</string>
+    <string name="dialog_hapus_message">Buku yang dihapus tidak bisa dikembalikan.</string>
+
+    <string-array name="kategori_list">
+        <item>Matematika</item>
+        <item>Teknik</item>
+        <item>Sains</item>
+        <item>Ekonomi dan Bisnis</item>
+        <item>Hukum</item>
+        <item>Kedokteran dan Kesehatan</item>
+        <item>Bahasa dan Sastra</item>
+        <item>Novel</item>
+        <item>Lainnya</item>
+    </string-array>
+
+    <string-array name="kondisi_list">
+        <item>Baru</item>
+        <item>Bagus</item>
+        <item>Cukup</item>
+    </string-array>
+
+    <string name="hint_cari">Cari judul atau penulis</string>
+    <string name="btn_filter">Filter</string>
+    <string name="btn_filter_aktif_format">Filter (%1$d)</string>
+    <string name="title_filter">Filter Buku</string>
+    <string name="btn_terapkan">Terapkan</string>
+    <string name="btn_reset">Reset</string>
+    <string name="kategori_semua">Semua kategori</string>
+    <string name="hint_min_harga">Harga minimum (Rp)</string>
+    <string name="hint_max_harga">Harga maksimum (Rp)</string>
+    <string name="empty_hasil_filter">Buku tidak ditemukan</string>
+    <string name="menu_lainnya">Menu</string>
+
+    <string name="btn_kamera">Kamera</string>
+    <string name="btn_galeri">Galeri</string>
+    <string name="btn_hapus_foto">Hapus foto</string>
+    <string name="cd_foto_buku">Foto buku</string>
+    <string name="error_izin_kamera">Izin kamera ditolak. Gunakan Galeri atau aktifkan izin di Pengaturan.</string>
+    <string name="error_kamera_tidak_ada">Tidak ada aplikasi kamera di perangkat ini</string>
+    <string name="error_foto_proses">Gagal memproses foto: %1$s</string>
+    <string name="error_upload_foto">Gagal mengunggah foto: %1$s</string>
+    <string name="error_jaringan_muat">Tidak ada koneksi internet. Data akan dimuat otomatis saat internet kembali.</string>
+
+    <string name="btn_edit_profil">Edit Profil</string>
+    <string name="title_edit_profil">Edit Profil</string>
+    <string name="label_lokasi">Lokasi</string>
+    <string name="hint_lokasi">Lokasi</string>
+    <string name="lokasi_belum_diisi">Belum diisi</string>
+    <string name="detail_lokasi_format">Lokasi: %1$s</string>
+    <string name="btn_lihat_peta">Lihat di Peta</string>
+    <string name="error_lokasi_kosong">Lokasi tidak boleh kosong</string>
+    <string name="helper_lokasi">Kota atau kabupaten, contoh: Banda Aceh, Medan, Jakarta Selatan</string>
+    <string name="hint_filter_lokasi">Lokasi (kata kunci)</string>
+    <string name="helper_filter_lokasi">Contoh: aceh, medan, jakarta. Kosongkan untuk semua lokasi</string>
+    <string name="error_lokasi_pendek">Lokasi minimal 3 karakter</string>
+    <string name="error_lokasi_panjang">Lokasi maksimal 60 karakter</string>
+    <string name="error_lokasi_angka">Isi dengan nama tempat, bukan angka saja</string>
+    <string name="error_peta_tidak_bisa">Tidak bisa membuka peta</string>
+    <string name="error_ubah_profil">Gagal menyimpan profil: %1$s</string>
+    <string name="error_update_buku_penjual">Profil tersimpan, tetapi data pada sebagian buku belum diperbarui: %1$s</string>
+    <string name="msg_profil_diperbarui">Profil diperbarui</string>
+
+    <string name="hint_stok">Stok (jumlah)</string>
+    <string name="stok_format">Stok: %1$d</string>
+    <string name="stok_habis">Stok habis</string>
+    <string name="btn_kurangi_stok">Terjual 1 (kurangi stok)</string>
+    <string name="error_stok_minimal">Stok minimal 1 dan maksimal 9999</string>
+    <string name="error_stok_tidak_valid">Stok harus berupa angka 0 sampai 9999</string>
+    <string name="error_ubah_stok">Gagal mengubah stok: %1$s</string>
+
+    <string name="link_lupa_sandi">Lupa kata sandi?</string>
+    <string name="title_lupa_sandi">Atur Ulang Kata Sandi</string>
+    <string name="msg_lupa_sandi">Masukkan email akunmu. Kami akan mengirim tautan untuk membuat kata sandi baru.</string>
+    <string name="btn_kirim_tautan">Kirim Tautan</string>
+    <string name="title_cek_email">Periksa Email</string>
+    <string name="msg_tautan_terkirim">Jika email terdaftar, tautan untuk mengatur ulang kata sandi sudah dikirim. Periksa juga folder Spam.</string>
+    <string name="btn_ok">OK</string>
+    <string name="error_terlalu_banyak">Terlalu banyak percobaan. Coba lagi beberapa saat lagi.</string>
+
+    <string name="label_foto_profil">Foto profil (opsional)</string>
+    <string name="cd_foto_profil">Foto profil</string>
+
+</resources>
